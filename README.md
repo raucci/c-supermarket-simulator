@@ -1,6 +1,6 @@
 # Supermarket Checkout Simulator (C)
 
-Discrete-time supermarket checkout and queue simulator developed in **C** for **Data Structures (*Estruturas de Dados*)** at **ESTGV — Polytechnic Institute of Viseu (IPV)**.
+Discrete-time supermarket checkout and queue simulator developed in **C** for **Data Structures (*Estruturas de Dados*)** at **ESTGV — Polytechnic University of Viseu (UPV)**.
 
 **Authors:** Luca Ferreira Raucci (`32269`) & Afonso Figueiredo Corte Real (`32987`)
 
