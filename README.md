@@ -1,8 +1,8 @@
 # Supermarket Checkout Simulator (C)
 
-Discrete-time supermarket checkout and queue simulator developed in **C** for **Data Structures (*Estruturas de Dados*)** at **ESTGV — Polytechnic University of Viseu (UPV)**.
+Discrete-time supermarket checkout and queue simulator developed in **C** for **Data Structures (*Estruturas de Dados*)** at **ESTGV / Polytechnic University of Viseu (UPV)**.
 
-**Authors:** Luca Ferreira Raucci (`32269`) & Afonso Figueiredo Corte Real (`32987`)
+**Author:** Luca Ferreira Raucci (2-student academic team project)
 
 ## Data Structures & Features
 
@@ -13,13 +13,13 @@ Discrete-time supermarket checkout and queue simulator developed in **C** for **
 
 ## Project Structure
 
-- `main.c` — Simulation loop & interactive menu
-- `Supermercado.h` / `Supermercado.c` — Hash table, queues, dynamic lane scaling, memory telemetry & CSV logging
-- `Pessoa.h` — `PRODUTO`, `NO_PRODUTO`, `CLIENTE`, `FUNCIONARIO` definitions
-- `Relogio.h` / `Relogio.c` — Simulation clock utilities
-- `Uteis.h` / `Uteis.c` — Helper utilities
-- `configuracao.txt`, `clientes.txt`, `produtos.txt`, `funcionarios.txt` — Input datasets & simulation parameters
-- `RelatorioED.pdf` — Academic technical report
+- `main.c`: Simulation loop & interactive menu
+- `Supermercado.h` / `Supermercado.c`: Hash table, queues, dynamic lane scaling, memory telemetry & CSV logging
+- `Pessoa.h`: `PRODUTO`, `NO_PRODUTO`, `CLIENTE`, `FUNCIONARIO` definitions
+- `Relogio.h` / `Relogio.c`: Simulation clock utilities
+- `Uteis.h` / `Uteis.c`: Helper utilities
+- `configuracao.txt`, `clientes.txt`, `produtos.txt`, `funcionarios.txt`: Input datasets & simulation parameters
+- `RelatorioED.pdf`: Academic technical report
 
 ## Build & Run
 
